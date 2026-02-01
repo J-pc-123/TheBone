@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "the-bone",
+	"version": "${version}",
+	"name": "The Bone",
+	"description": "This is a mod about bone",
+	"authors": [
+		"J_pc"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/the-bone/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.TheBone"
+		],
+		"fabric-datagen": [
+			"com.example.TheBoneDataGenerator"
+		]
+	},
+	"mixins": [
+		"the-bone.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.9",
+		"minecraft": "~1.20",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
